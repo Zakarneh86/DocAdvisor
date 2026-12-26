@@ -214,6 +214,7 @@ with st.sidebar:
                                     f"Extracting page {page_index + 1} out of {page_count}"
                                 )
                                 result = main.extract_text([pdf[page_index]], openai_client, main.extract_system_prompt)
+                                st.write(result)
                                 if page_index == 0:
                                     document_id = result.document_id
                                     document_name = result.document_name
