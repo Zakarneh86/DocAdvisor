@@ -219,7 +219,7 @@ with st.sidebar:
                                     document_id = result.document_id
                                     document_name = result.document_name
                                 documents.append(main.Document(
-                                    page_content=result.pages[0].text,
+                                    page_content=result.text,
                                     metadata={
                                         "source": uploaded_file.name,
                                         "document_id": document_id,
