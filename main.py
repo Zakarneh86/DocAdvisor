@@ -134,6 +134,7 @@ def extract_text(pages, client, system_prompt):
         temperature=0,
         response_format=ExtractedDocument
     )
+    print(response)
     return response.choices[0].message.parsed
 
 ## c) Full Document Text Extraction 3 pages a time
